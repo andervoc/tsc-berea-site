@@ -1,0 +1,26 @@
+@font-face { font-family: "Source Serif 4"; font-weight: 400; src: url("/fonts/source_serif_regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Source Serif 4"; font-weight: 600; src: url("/fonts/source_serif_semibold.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Manrope"; font-weight: 400; src: url("/fonts/manrope_regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Manrope"; font-weight: 600; src: url("/fonts/manrope_semibold.ttf") format("truetype"); font-display: swap; }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.0625rem/1.65 var(--berea-font-ui); }
+h1, h2 { font-family: var(--berea-font-serif); font-weight: 600; color: var(--heading); line-height: 1.2; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .5em; }
+h2 { font-size: 1.5rem; margin: 2em 0 .5em; }
+a { color: var(--accent); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-graphic); outline-offset: 3px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+.site-header { padding: 1.25rem 0; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.site-header img { height: 36px; width: auto; display: block; }
+.btn { display: inline-block; padding: .75rem 1.25rem; border-radius: 10px; background: var(--action-bg); color: var(--action-text); font-weight: 600; text-decoration: none; }
+.hero { padding: 3rem 0 1rem; }
+.lead { font-family: var(--berea-font-serif); font-size: 1.25rem; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.shot { width: 100%; height: auto; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+.card { background: var(--surface); border-radius: 14px; padding: 1.5rem; margin: 1.5rem 0; }
+.site-footer { margin-top: 4rem; padding: 2rem 0; font-size: .9375rem; border-top: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+code { font-size: .95em; }
+ul, ol { padding-left: 1.25rem; }
+@media (prefers-reduced-motion: no-preference) { .btn { transition: opacity .15s; } .btn:hover { opacity: .9; } }

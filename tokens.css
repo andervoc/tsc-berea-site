@@ -1,0 +1,41 @@
+/* Berea — tokens da marca "Marcador". Fonte: brand/brand-guidelines.md. Espelho: tokens.json. */
+:root {
+  /* Marca */
+  --berea-musgo: #2e4a3c;
+  --berea-musgo-escuro: #1f3328;
+  --berea-areia: #eae1cc;
+  --berea-papel: #f6f0e1;
+  --berea-cobre: #b8651f; /* só gráfico (3,75:1 sobre papel); texto usa cobre-texto */
+  --berea-cobre-texto: #8a4a14; /* 6,0:1 sobre papel */
+  --berea-cobre-claro: #d98a43; /* fita do ícone e acento no escuro */
+  --berea-pedra: #3b3a36;
+  --berea-fundo-escuro: #17201b;
+  --berea-superficie-escura: #202b25;
+
+  /* Tipografia (arquivos embutidos nos apps: offline) */
+  --berea-font-serif: "Source Serif 4", Georgia, serif;
+  --berea-font-ui: "Manrope", system-ui, sans-serif;
+
+  /* Semânticos — claro */
+  --bg: var(--berea-papel);
+  --surface: #fffdf8;
+  --text: var(--berea-pedra);
+  --heading: var(--berea-musgo);
+  --accent: var(--berea-cobre-texto);
+  --accent-graphic: var(--berea-cobre);
+  --action-bg: var(--berea-musgo);
+  --action-text: var(--berea-areia);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: var(--berea-fundo-escuro);
+    --surface: var(--berea-superficie-escura);
+    --text: var(--berea-areia);
+    --heading: var(--berea-areia);
+    --accent: var(--berea-cobre-claro);
+    --accent-graphic: var(--berea-cobre-claro);
+    --action-bg: var(--berea-areia);
+    --action-text: var(--berea-musgo-escuro);
+  }
+}
