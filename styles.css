@@ -14,7 +14,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-graphic); 
 .site-header { padding: 1.25rem 0; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .site-header img { height: 36px; width: auto; display: block; }
-.btn { display: inline-block; padding: .75rem 1.25rem; border-radius: 10px; background: var(--action-bg); color: var(--action-text); font-weight: 600; text-decoration: none; }
+.btn { display: inline-block; padding: .75rem 1.25rem; border-radius: 10px; background: var(--accent); color: var(--berea-areia); font-weight: 600; text-decoration: none; }
 .hero { padding: 3rem 0 1rem; }
 .lead { font-family: var(--berea-font-serif); font-size: 1.25rem; }
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
@@ -24,3 +24,4 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-graphic); 
 code { font-size: .95em; }
 ul, ol { padding-left: 1.25rem; }
 @media (prefers-reduced-motion: no-preference) { .btn { transition: opacity .15s; } .btn:hover { opacity: .9; } }
+@media (prefers-color-scheme: dark) { .btn { color: var(--berea-musgo-escuro); } }

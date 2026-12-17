@@ -124,6 +124,15 @@ def check_drift():
     cname = ROOT / "CNAME"
     if not cname.exists() or cname.read_text().strip() != "tsc-berea.com.br":
         errors.append("CNAME deve conter tsc-berea.com.br")
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    if 'id="testar"' not in home:
+        errors.append('index.html: falta a seção id="testar"')
+    if len(re.findall(r"https://wa\.me/", home)) != 1:
+        errors.append("index.html: deve haver exatamente um link de WhatsApp")
+    if f"mailto:{EMAIL}" not in home:
+        errors.append("index.html: falta o e-mail de contato")
+    if "Bíblia Livre" not in home:
+        errors.append("index.html: falta o crédito da Bíblia Livre (CC BY 3.0 Brasil)")
     return errors
 
 

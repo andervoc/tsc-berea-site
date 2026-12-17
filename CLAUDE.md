@@ -7,3 +7,4 @@ Site estático de tsc-berea.com.br (vitrine do Berea Estudos e política de priv
 - Cores e fontes: `tokens.css` é cópia de `../brand/tokens.css`; mude lá e copie.
 - Peça autorização antes de cada commit e de cada publicação. Repo público (Pages gratuito): só conteúdo já público.
 - Spec e plano: `../docs/superpowers/specs/2026-12-16-site-tsc-berea-design.md` e `../docs/superpowers/plans/2026-12-16-site-tsc-berea.md`.
+- Referência: `docs/arquitetura/site.md` (publicação, política, botão, testes, o que falta).
