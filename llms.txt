@@ -1,0 +1,36 @@
+# Berea
+
+> App Android grátis de Bíblia e estudos para quem prega e ensina. Funciona sem internet, sem conta e sem anúncios. Peça acesso ao teste fechado.
+
+Berea reúne Bíblia, estudos e modo púlpito no seu Android. Funciona sem internet, não pede conta e não tem anúncios. Grátis, sem compras no app. Teste fechado no Android em preparação.
+
+## Da leitura ao púlpito
+
+- Leia sem baixar nada. A Bíblia Livre e a Nova Bíblia Viva já vêm no app. Busque palavras, marque versículos, ajuste a letra, use o tema claro ou escuro.
+- Prepare seu estudo. Escreva com texto formatado, imagens e referências bíblicas. Exporte em PDF ou leve o arquivo .estudo para outro aparelho.
+- Pregue sem perder o fio. O modo púlpito mostra páginas inteiras e cronômetro, e projeta o versículo numa TV ou projetor da sua rede.
+- Siga durante a semana. Planos de leitura, pedidos de oração com diário e memorização de versículos com revisão em intervalos crescentes.
+
+## Perguntas frequentes
+
+### Quanto custa o Berea?
+
+Nada. O app é grátis, sem compras e sem anúncios.
+
+### Funciona sem internet?
+
+Sim. Leitura e estudos funcionam sem internet; ela só é necessária para baixar outras versões da Bíblia. A projeção usa a rede local.
+
+### Em quais aparelhos funciona?
+
+Em Android. Estamos montando o teste fechado; o app ainda não está na Play Store.
+
+### Preciso criar uma conta?
+
+Não, o app não pede conta. Para entrar no teste, pedimos o Gmail que você usa na Play Store, para liberar o download.
+
+## Links
+
+- [Página inicial](https://tsc-berea.com.br/)
+- [Política de privacidade](https://tsc-berea.com.br/privacidade/)
+- Contato: andervoc@gmail.com

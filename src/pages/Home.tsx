@@ -8,6 +8,27 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
     ["captura-4-estudo", h.shotEditor],
     ["captura-5-pulpito", h.shotPulpit],
   ];
+  const url = "https://tsc-berea.com.br/";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Organization", "@id": `${url}#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url, logo: `${url}logo/berea-symbol.svg`, email },
+      { "@type": "WebSite", name: "Berea", url, inLanguage: t.lang },
+      {
+        "@type": "MobileApplication",
+        name: "Berea",
+        description: h.description,
+        url,
+        operatingSystem: "Android",
+        applicationCategory: "ReferenceApplication",
+        inLanguage: t.lang,
+        offers: { "@type": "Offer", price: 0, priceCurrency: "BRL" },
+        featureList: h.features.map(([, text]) => text),
+        screenshot: shots.map(([file]) => `${url}capturas/${file}.png`),
+        publisher: { "@id": `${url}#empresa` },
+      },
+    ],
+  };
   return (
     <html lang={t.lang}>
       <head>
@@ -23,6 +44,15 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <meta property="og:type" content="website" />
         <link rel="stylesheet" href="/tokens.css" />
         <link rel="stylesheet" href="/styles.css" />
+        <meta property="og:url" content={url} />
+        <meta property="og:site_name" content="Berea" />
+        <meta property="og:locale" content="pt_BR" />
+        <meta property="og:image:width" content="1024" />
+        <meta property="og:image:height" content="500" />
+        <meta property="og:image:alt" content="Berea: onde você parou, você continua" />
+        <meta name="twitter:card" content="summary_large_image" />
+        {/* dado estruturado, não JavaScript; "<" escapado para não fechar a tag */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       </head>
       <body>
         <header className="site-header">
@@ -39,6 +69,7 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
             <h1>{h.heading}</h1>
             <p className="lead">{h.lead}</p>
             <p><a className="btn" href="#testar">{h.wantTest}</a></p>
+            <p>{h.offer}</p>
           </section>
           <section>
             <h2>{h.featuresHeading}</h2>
@@ -57,8 +88,17 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
             <h2>{h.dataHeading}</h2>
             <p>{h.dataBefore}<a href="/privacidade/">{h.policyLink}</a>.</p>
           </section>
+          <section className="faq">
+            <h2>{h.faqHeading}</h2>
+            {h.faq.map(([question, answer]) => (
+              <div key={question}>
+                <h3>{question}</h3>
+                <p>{answer}</p>
+              </div>
+            ))}
+          </section>
           <section id="testar" className="card">
-            <h2 style={{ marginTop: 0 }}>{h.wantTest}</h2>
+            <h2 style={{ marginTop: 0 }}>{h.testHeading}</h2>
             <p>{h.testIntro}</p>
             <p><a className="btn" href={wa}>{h.whatsappButton}</a></p>
             <p>{h.emailBefore}<a href={`mailto:${email}`}>{email}</a>.</p>
