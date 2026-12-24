@@ -25,6 +25,14 @@ Sim. Leitura e estudos funcionam sem internet; ela só é necessária para baixa
 
 Em Android. Estamos montando o teste fechado; o app ainda não está na Play Store.
 
+### Tem NVI ou ARA?
+
+Não vêm no app, por direitos autorais. Vêm a Bíblia Livre e a Nova Bíblia Viva, e há outras para baixar. Você também pode importar um texto que tenha o direito de usar.
+
+### E se eu trocar de celular?
+
+Exporte seus estudos em arquivo ou ative o backup automático numa pasta sua.
+
 ### Preciso criar uma conta?
 
 Não, o app não pede conta. Para entrar no teste, pedimos o Gmail que você usa na Play Store, para liberar o download.

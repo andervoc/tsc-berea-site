@@ -66,10 +66,13 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         </header>
         <main className="wrap">
           <section className="hero">
+            <div>
             <h1>{h.heading}</h1>
             <p className="lead">{h.lead}</p>
             <p><a className="btn" href="#testar">{h.wantTest}</a></p>
-            <p>{h.offer}</p>
+            <p>{h.offer} {h.waitlist}</p>
+            </div>
+            <img className="shot" src="/capturas/captura-5-pulpito.png" alt={h.shotPulpit} width="400" height="590" />
           </section>
           <section>
             <h2>{h.featuresHeading}</h2>
@@ -79,7 +82,7 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
               ))}
             </ul>
             <div className="shots">
-              {shots.map(([file, alt]) => (
+              {shots.slice(0, 2).map(([file, alt]) => (
                 <img key={file} className="shot" src={`/capturas/${file}.png`} alt={alt} width="400" height="590" loading="lazy" />
               ))}
             </div>

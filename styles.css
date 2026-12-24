@@ -16,6 +16,8 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-graphic); 
 .site-header img { height: 36px; width: auto; display: block; }
 .btn { display: inline-block; padding: .75rem 1.25rem; border-radius: 10px; background: var(--accent); color: var(--berea-areia); font-weight: 600; text-decoration: none; }
 .hero { padding: 3rem 0 1rem; }
+.hero .shot { display: block; max-width: 210px; margin: 1.5rem auto 0; }
+@media (min-width: 640px) { .hero { display: grid; grid-template-columns: 1fr 210px; gap: 2rem; align-items: center; } .hero .shot { margin: 0; } }
 .lead { font-family: var(--berea-font-serif); font-size: 1.25rem; }
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
 .shot { width: 100%; height: auto; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
