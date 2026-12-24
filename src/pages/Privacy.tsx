@@ -17,9 +17,11 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
       <body>
         <header className="site-header">
           <div className="wrap">
-            {/* fetchPriority low: sem isto o React acrescenta um preload no head */}
             <a href="/">
-              <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" fetchPriority="low" />
+              <picture>
+                <source srcSet="/logo/berea-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
+                <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" />
+              </picture>
             </a>
           </div>
         </header>
