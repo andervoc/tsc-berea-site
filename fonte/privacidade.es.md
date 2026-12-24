@@ -4,11 +4,11 @@
 
 Esta es una traducción. En caso de diferencia con la [versión en portugués](/privacidade/), prevalece el portugués.
 
-Berea es una aplicación de estudio bíblico que funciona en tu dispositivo, sin cuenta y sin servidor propio. **No recogemos, no vendemos ni compartimos datos personales**, y la app no tiene anuncios ni herramientas de análisis o rastreo.
+Berea es una aplicación de estudio bíblico que funciona en tu dispositivo, sin cuenta y sin servidor propio. **No recopilamos, no vendemos ni compartimos datos personales**, y la app no tiene anuncios ni herramientas de análisis o rastreo.
 
 ## Lo que se queda en tu dispositivo
 
-Todo lo que creas se queda solo en el dispositivo: estudios y sus imágenes, peticiones de oración y su diario, versículos para memorizar, planes de lectura, destacados y ajustes. No tenemos acceso a nada de eso.
+Todo lo que creas se queda solo en el dispositivo: estudios y sus imágenes, peticiones de oración y su diario, versículos para memorizar, planes de lectura, resaltados y configuración. No tenemos acceso a nada de eso.
 
 ## Cuándo la app usa la red
 
@@ -23,21 +23,21 @@ El sitio tsc-berea.com.br está alojado en GitHub Pages, que registra la direcci
 
 ## Archivos que exportas o importas
 
-Puedes exportar tus estudios a un archivo `.estudo`, generar un PDF o activar la copia automática en una carpeta que elijas. Esos archivos pueden contener tus notas y peticiones de oración. Quién los recibe, y dónde se guardan, lo decides tú.
+Puedes exportar tus estudios a un archivo `.estudo`, generar un PDF o activar la copia de seguridad automática en una carpeta que elijas. Esos archivos pueden contener tus notas y peticiones de oración. Quién los recibe, y dónde se guardan, lo decides tú.
 
 Al importar el texto de una Biblia desde un archivo tuyo, el archivo se lee y se guarda solo en el dispositivo. Declaras que tienes derecho a usarlo.
 
 ## Copia de seguridad de Android
 
-Si activaste la copia de seguridad de Android, el sistema guarda en tu cuenta de Google la base de datos de la app, con tus estudios, peticiones de oración, versículos para memorizar y planes de lectura, para que los recuperes al cambiar de dispositivo. Las versiones de la Biblia y los adjuntos de audio y video no entran en esa copia. Es una función del sistema, controlada en los ajustes de Android y protegida por tu cuenta de Google, y no llega a nosotros. Para no tener copia, desactiva la copia de seguridad del dispositivo en los ajustes de Android.
+Si activaste la copia de seguridad de Android, el sistema guarda en tu cuenta de Google la base de datos de la app, con tus estudios, peticiones de oración, versículos para memorizar y planes de lectura, para que los recuperes al cambiar de dispositivo. Las versiones de la Biblia y los adjuntos de audio y video no entran en esa copia. Es una función del sistema, controlada en la configuración de Android y protegida por tu cuenta de Google, y no llega a nosotros. Para no tener copia, desactiva la copia de seguridad del dispositivo en la configuración de Android.
 
 ## Niños
 
-Berea no está dirigido a niños y no recoge datos de nadie.
+Berea no está dirigido a niños y no recopila datos de nadie.
 
 ## Tus derechos
 
-Como no recogemos datos personales, no tenemos datos tuyos a los que acceder, corregir o borrar. Para borrar lo que está en el dispositivo, borra los estudios en la app o desinstálala.
+Como no recopilamos datos personales, no tenemos datos tuyos a los que acceder, corregir o borrar. Para borrar lo que está en el dispositivo, borra los estudios en la app o desinstálala.
 
 ## Cambios en esta política
 

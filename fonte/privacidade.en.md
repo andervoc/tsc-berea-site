@@ -45,5 +45,5 @@ If the app starts handling data differently, this page will be updated beforehan
 
 ## Contact
 
-Responsible: Anderson Barbosa de Souza (Tudo Sob Controle Tecnologia Ltda, CNPJ 55.343.183/0001-30)
+Responsible party: Anderson Barbosa de Souza (Tudo Sob Controle Tecnologia Ltda, CNPJ 55.343.183/0001-30)
 Email: andervoc@gmail.com
