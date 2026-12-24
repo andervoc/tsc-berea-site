@@ -13,7 +13,7 @@ Todo lo que creas se queda solo en el dispositivo: estudios y sus imágenes, pet
 ## Cuándo la app usa la red
 
 1. **Descargar versiones de la Biblia.** Al abrir la pantalla de versiones, la app consulta una lista y descarga los archivos elegidos del repositorio público `andervoc/berea-biblias`, alojado en GitHub. GitHub ve la dirección IP del dispositivo, como en cualquier descarga. La app no envía ningún dato tuyo en esas consultas.
-2. **Proyectar el púlpito en una TV o un proyector.** Si usas esta función, la app busca dispositivos en tu red local (Wi-Fi) y les envía las imágenes de las diapositivas, directamente desde el dispositivo, sin pasar por internet.
+2. **Proyectar las diapositivas del púlpito en una TV o un proyector.** Si usas esta función, la app busca dispositivos en tu red local (Wi-Fi) y les envía las imágenes de las diapositivas, directamente desde el dispositivo, sin pasar por internet.
 
 Fuera de eso, la app no se conecta a nada. Sin internet, la lectura, los estudios y las demás funciones siguen funcionando.
 
