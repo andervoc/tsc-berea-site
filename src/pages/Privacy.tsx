@@ -1,4 +1,5 @@
 import type { Dictionary } from "../i18n/pt";
+import { Alternates, LanguageLinks, site } from "../languages";
 
 export function Privacy({ t, body }: { t: Dictionary; body: string }) {
   const p = t.privacy;
@@ -9,7 +10,8 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{p.title}</title>
         <meta name="description" content={p.description} />
-        <link rel="canonical" href="https://tsc-berea.com.br/privacidade/" />
+        <link rel="canonical" href={site + t.paths.privacy} />
+        <Alternates page="privacy" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="/tokens.css" />
         <link rel="stylesheet" href="/styles.css" />
@@ -17,7 +19,7 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
       <body>
         <header className="site-header">
           <div className="wrap">
-            <a href="/">
+            <a href={t.paths.home}>
               <picture>
                 <source srcSet="/logo/berea-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
                 <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" />
@@ -28,7 +30,8 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
         <main className="wrap" dangerouslySetInnerHTML={{ __html: body }} />
         <footer className="site-footer">
           <div className="wrap">
-            <a href="/">{p.home}</a> · {p.company}
+            <a href={t.paths.home}>{p.home}</a> · {p.company}
+            <LanguageLinks t={t} page="privacy" />
           </div>
         </footer>
       </body>

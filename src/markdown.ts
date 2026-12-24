@@ -3,6 +3,7 @@ const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").rep
 const inline = (text: string) =>
   escape(text)
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[(.+?)\]\((\/[^)]*)\)/g, '<a href="$2">$1</a>')
     .replace(/`(.+?)`/g, "<code>$1</code>")
     .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1">$1</a>');
 

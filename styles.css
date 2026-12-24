@@ -21,6 +21,9 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-graphic); 
 .shot { width: 100%; height: auto; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
 .card { background: var(--surface); border-radius: 14px; padding: 1.5rem; margin: 1.5rem 0; }
 .site-footer { margin-top: 4rem; padding: 2rem 0; font-size: .9375rem; border-top: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+.languages { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: 1rem; }
+.languages a { padding: .625rem 0; }
+.languages [aria-current] { color: var(--text); font-weight: 600; text-decoration: none; }
 code { font-size: .95em; }
 ul, ol { padding-left: 1.25rem; }
 @media (prefers-reduced-motion: no-preference) { .btn { transition: opacity .15s; } .btn:hover { opacity: .9; } }

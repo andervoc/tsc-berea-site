@@ -1,5 +1,9 @@
 export const pt = {
   lang: "pt-BR",
+  label: "Português",
+  languages: "Idiomas",
+  ogLocale: "pt_BR",
+  paths: { home: "/", privacy: "/privacidade/" },
   home: {
     title: "Berea: app de Bíblia e estudos para pregar, sem internet",
     description:
@@ -17,6 +21,7 @@ export const pt = {
       ["Pregue sem perder o fio.", "O modo púlpito mostra páginas inteiras e cronômetro, e projeta o versículo numa TV ou projetor da sua rede."],
       ["Siga durante a semana.", "Planos de leitura, pedidos de oração com diário e memorização de versículos com revisão em intervalos crescentes."],
     ],
+    ogImageAlt: "Berea: onde você parou, você continua",
     shotReader: "Leitor da Bíblia no Berea",
     shotEditor: "Editor de estudos no Berea, com texto formatado",
     shotPulpit: "Modo púlpito do Berea",

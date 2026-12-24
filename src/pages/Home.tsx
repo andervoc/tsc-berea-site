@@ -1,4 +1,5 @@
 import type { Dictionary } from "../i18n/pt";
+import { Alternates, LanguageLinks, site } from "../languages";
 
 export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; whatsapp: string }) {
   const h = t.home;
@@ -8,11 +9,11 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
     ["captura-4-estudo", h.shotEditor],
     ["captura-5-pulpito", h.shotPulpit],
   ];
-  const url = "https://tsc-berea.com.br/";
+  const url = site + t.paths.home;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": `${url}#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url, logo: `${url}logo/berea-symbol.svg`, email },
+      { "@type": "Organization", "@id": `${site}/#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url: `${site}/`, logo: `${site}/logo/berea-symbol.svg`, email },
       { "@type": "WebSite", name: "Berea", url, inLanguage: t.lang },
       {
         "@type": "MobileApplication",
@@ -24,8 +25,8 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         inLanguage: t.lang,
         offers: { "@type": "Offer", price: 0, priceCurrency: "BRL" },
         featureList: h.features.map(([, text]) => text),
-        screenshot: shots.map(([file]) => `${url}capturas/${file}.png`),
-        publisher: { "@id": `${url}#empresa` },
+        screenshot: shots.map(([file]) => `${site}/capturas/${file}.png`),
+        publisher: { "@id": `${site}/#empresa` },
       },
     ],
   };
@@ -36,7 +37,8 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{h.title}</title>
         <meta name="description" content={h.description} />
-        <link rel="canonical" href="https://tsc-berea.com.br/" />
+        <link rel="canonical" href={url} />
+        <Alternates page="home" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <meta property="og:title" content={h.ogTitle} />
         <meta property="og:description" content={h.ogDescription} />
@@ -46,10 +48,10 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <link rel="stylesheet" href="/styles.css" />
         <meta property="og:url" content={url} />
         <meta property="og:site_name" content="Berea" />
-        <meta property="og:locale" content="pt_BR" />
+        <meta property="og:locale" content={t.ogLocale} />
         <meta property="og:image:width" content="1024" />
         <meta property="og:image:height" content="500" />
-        <meta property="og:image:alt" content="Berea: onde você parou, você continua" />
+        <meta property="og:image:alt" content={h.ogImageAlt} />
         <meta name="twitter:card" content="summary_large_image" />
         {/* dado estruturado, não JavaScript; "<" escapado para não fechar a tag */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
@@ -86,7 +88,7 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
           </section>
           <section>
             <h2>{h.dataHeading}</h2>
-            <p>{h.dataBefore}<a href="/privacidade/">{h.policyLink}</a>.</p>
+            <p>{h.dataBefore}<a href={t.paths.privacy}>{h.policyLink}</a>.</p>
           </section>
           <section className="faq">
             <h2>{h.faqHeading}</h2>
@@ -106,9 +108,10 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         </main>
         <footer className="site-footer">
           <div className="wrap">
-            <p><a href="/privacidade/">{h.footerPolicy}</a></p>
+            <p><a href={t.paths.privacy}>{h.footerPolicy}</a></p>
             <p>{h.footerCompany}</p>
             <p>{h.footerCredits}</p>
+            <LanguageLinks t={t} page="home" />
           </div>
         </footer>
       </body>

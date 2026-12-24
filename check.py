@@ -7,7 +7,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-PAGES = ["index.html", "privacidade/index.html", "404.html"]
+SITE = "https://tsc-berea.com.br"
+# idioma -> (início, política)
+LANGS = {"pt-BR": ("/", "/privacidade/"), "en": ("/en/", "/en/privacy/"), "es": ("/es/", "/es/privacidad/")}
+PAGES = {f"{path[1:]}index.html": lang for lang, paths in LANGS.items() for path in paths} | {"404.html": "pt-BR"}
 CONTATO = ROOT / "contato.txt"
 EMAIL = CONTATO.read_text().strip() if CONTATO.exists() else ""
 WHATSAPP = re.compile(r"^https://wa\.me/55\d{10,11}\?text=")
@@ -22,6 +25,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links, self.resources, self.ids = [], [], set()
+        self.alternates = {}
         self.h1 = 0
         self.title = ""
         self.description = ""
@@ -43,6 +47,8 @@ class Page(HTMLParser):
             self.description = a.get("content", "")
         elif tag == "a" and "href" in a:
             self.links.append(a["href"])
+        elif tag == "link" and a.get("rel") == "alternate":
+            self.alternates[a.get("hreflang")] = a.get("href")
         elif tag == "link" and "href" in a and a.get("rel") != "canonical":
             self.resources.append(a["href"])
         elif tag in ("img", "script", "source") and "src" in a:
@@ -75,8 +81,15 @@ def check_page(name):
         return [f"{name}: arquivo não existe"]
     p = Page()
     p.feed(path.read_text(encoding="utf-8"))
-    if p.lang != "pt-BR":
-        errors.append(f"{name}: <html lang> deve ser pt-BR")
+    lang = PAGES[name]
+    if p.lang != lang:
+        errors.append(f"{name}: <html lang> deve ser {lang}")
+    if name != "404.html":
+        kind = 0 if f"/{name.removesuffix('index.html')}" == LANGS[lang][0] else 1
+        expected = {code: SITE + paths[kind] for code, paths in LANGS.items()}
+        expected["x-default"] = expected["en"]
+        if p.alternates != expected:
+            errors.append(f"{name}: hreflang incompleto ou errado")
     if not p.title.strip():
         errors.append(f"{name}: sem <title>")
     if not p.description.strip():
@@ -114,21 +127,25 @@ def check_drift():
     if brand.exists() and (not tokens.exists() or tokens.read_text() != brand.read_text()):
         errors.append("tokens.css difere de ../brand/tokens.css")
     sitemap = ROOT / "sitemap.xml"
-    for url in ("https://tsc-berea.com.br/", "https://tsc-berea.com.br/privacidade/"):
-        if not sitemap.exists() or url not in sitemap.read_text():
+    for url in (SITE + path for paths in LANGS.values() for path in paths):
+        if not sitemap.exists() or f"<loc>{url}</loc>" not in sitemap.read_text():
             errors.append(f"sitemap.xml sem {url}")
     cname = ROOT / "CNAME"
     if not cname.exists() or cname.read_text().strip() != "tsc-berea.com.br":
         errors.append("CNAME deve conter tsc-berea.com.br")
-    home = (ROOT / "index.html").read_text(encoding="utf-8")
-    if 'id="testar"' not in home:
-        errors.append('index.html: falta a seção id="testar"')
-    if len(re.findall(r"https://wa\.me/", home)) != 1:
-        errors.append("index.html: deve haver exatamente um link de WhatsApp")
-    if f"mailto:{EMAIL}" not in home:
-        errors.append("index.html: falta o e-mail de contato")
-    if "Bíblia Livre" not in home:
-        errors.append("index.html: falta o crédito da Bíblia Livre (CC BY 3.0 Brasil)")
+    for path, _ in LANGS.values():
+        name = f"{path[1:]}index.html"
+        if not (ROOT / name).exists():
+            continue  # check_page já acusa
+        home = (ROOT / name).read_text(encoding="utf-8")
+        if 'id="testar"' not in home:
+            errors.append(f'{name}: falta a seção id="testar"')
+        if len(re.findall(r"https://wa\.me/", home)) != 1:
+            errors.append(f"{name}: deve haver exatamente um link de WhatsApp")
+        if f"mailto:{EMAIL}" not in home:
+            errors.append(f"{name}: falta o e-mail de contato")
+        if "Bíblia Livre" not in home:
+            errors.append(f"{name}: falta o crédito da Bíblia Livre (CC BY 3.0 Brasil)")
     return errors
 
 

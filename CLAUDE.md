@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Site estático de tsc-berea.com.br (vitrine do Berea Estudos e política de privacidade). HTML gerado no build por React (`npm ci && npm run build`) e commitado; sem JavaScript no navegador. Edite `src/` e `fonte/`, nunca `index.html` nem `privacidade/index.html`.
+Site estático de tsc-berea.com.br (vitrine do Berea Estudos e política de privacidade). HTML gerado no build por React (`npm ci && npm run build`) e commitado; sem JavaScript no navegador. Edite `src/` e `fonte/`, nunca os `index.html` gerados (raiz, `privacidade/`, `en/`, `es/`). `en`/`es` só vão para a `main` depois da etapa 4 da i18n (ver a referência).
 
 - Teste: `python3 check.py` (também roda no `pre-push`; ative com `git config core.hooksPath .githooks`).
 - Nenhum recurso externo: sem fontes do Google, analytics ou JavaScript (JSON-LD é dado e é permitido). Links de saída só `mailto:` (o de `contato.txt`) e `wa.me` (ver `check.py`).
