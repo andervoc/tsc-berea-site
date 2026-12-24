@@ -1,0 +1,29 @@
+{
+  "name": "tsc-berea-site",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsx tool/build.tsx",
+    "check": "tsx tool/build.tsx --check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andervoc/tsc-berea-site.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/andervoc/tsc-berea-site/issues"
+  },
+  "homepage": "https://github.com/andervoc/tsc-berea-site#readme",
+  "private": true,
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

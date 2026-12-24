@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Site estático de tsc-berea.com.br (vitrine do Berea Estudos e política de privacidade). Sem build: HTML e CSS à mão; só `tool/build_privacidade.py` gera `privacidade/index.html` a partir de `fonte/privacidade.md` (edite a fonte, nunca o HTML).
+Site estático de tsc-berea.com.br (vitrine do Berea Estudos e política de privacidade). HTML gerado no build por React (`npm ci && npm run build`) e commitado; sem JavaScript no navegador. Edite `src/` e `fonte/`, nunca `index.html` nem `privacidade/index.html`.
 
 - Teste: `python3 check.py` (também roda no `pre-push`; ative com `git config core.hooksPath .githooks`).
 - Nenhum recurso externo: sem fontes do Google, analytics ou scripts. Links de saída só `mailto:` (o de `contato.txt`) e `wa.me` (ver `check.py`).

@@ -106,13 +106,9 @@ def check_drift():
     errors = []
     if not re.fullmatch(r"[\w.+-]+@[\w-]+\.[\w.]+", EMAIL):
         errors.append("contato.txt deve ter o e-mail de contato (uma linha)")
-    out = subprocess.run([sys.executable, str(ROOT / "tool/build_privacidade.py"), "--stdout"],
-                         capture_output=True, text=True)
-    page = ROOT / "privacidade/index.html"
+    out = subprocess.run(["npm", "run", "--silent", "check"], cwd=ROOT, capture_output=True, text=True)
     if out.returncode != 0:
-        errors.append("privacidade: o conversor falhou: " + out.stderr.strip())
-    elif not page.exists() or page.read_text(encoding="utf-8") != out.stdout:
-        errors.append("privacidade/index.html difere do conversor: rode tool/build_privacidade.py")
+        errors.append("html: " + (out.stderr.strip() or "npm run check falhou"))
     brand = ROOT.parent / "brand/tokens.css"
     tokens = ROOT / "tokens.css"
     if brand.exists() and (not tokens.exists() or tokens.read_text() != brand.read_text()):
