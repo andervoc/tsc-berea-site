@@ -13,11 +13,11 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": `${site}/#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url: `${site}/`, logo: `${site}/logo/berea-symbol.svg`, email },
-      { "@type": "WebSite", name: "Berea", url, inLanguage: t.lang },
+      { "@type": "Organization", "@id": `${site}/#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url: `${site}/`, logo: `${site}/logo/scrutia-symbol.svg`, email },
+      { "@type": "WebSite", name: "Scrutia", url, inLanguage: t.lang },
       {
         "@type": "MobileApplication",
-        name: "Berea",
+        name: "Scrutia",
         description: h.description,
         url,
         operatingSystem: "Android",
@@ -42,12 +42,12 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <meta property="og:title" content={h.ogTitle} />
         <meta property="og:description" content={h.ogDescription} />
-        <meta property="og:image" content="https://tsc-berea.com.br/og.png" />
+        <meta property="og:image" content="https://scrutia.com.br/og.png" />
         <meta property="og:type" content="website" />
         <link rel="stylesheet" href="/tokens.css" />
         <link rel="stylesheet" href="/styles.css" />
         <meta property="og:url" content={url} />
-        <meta property="og:site_name" content="Berea" />
+        <meta property="og:site_name" content="Scrutia" />
         <meta property="og:locale" content={t.ogLocale} />
         <meta property="og:image:width" content="1024" />
         <meta property="og:image:height" content="500" />
@@ -60,8 +60,8 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <header className="site-header">
           <div className="wrap">
             <picture>
-              <source srcSet="/logo/berea-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
-              <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" />
+              <source srcSet="/logo/scrutia-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
+              <img src="/logo/scrutia-lockup-light.svg" alt="Scrutia" width="136" height="36" />
             </picture>
             <a className="btn" href="#testar">{h.wantTest}</a>
           </div>

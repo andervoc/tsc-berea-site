@@ -1,8 +1,8 @@
-# Berea
+# Scrutia
 
 > App Android grátis de Bíblia e estudos para quem prega e ensina. Funciona sem internet, sem conta e sem anúncios. Peça acesso ao teste fechado.
 
-Berea reúne Bíblia, estudos e modo púlpito no seu Android. Funciona sem internet, não pede conta e não tem anúncios. Grátis, sem compras no app. Teste fechado no Android em preparação.
+Scrutia reúne Bíblia, estudos e modo púlpito no seu Android. Funciona sem internet, não pede conta e não tem anúncios. Grátis, sem compras no app. Teste fechado no Android em preparação.
 
 ## Da leitura ao púlpito
 
@@ -13,7 +13,7 @@ Berea reúne Bíblia, estudos e modo púlpito no seu Android. Funciona sem inter
 
 ## Perguntas frequentes
 
-### Quanto custa o Berea?
+### Quanto custa o Scrutia?
 
 Nada. O app é grátis, sem compras e sem anúncios.
 
@@ -39,6 +39,6 @@ Não, o app não pede conta. Para entrar no teste, pedimos o Gmail que você usa
 
 ## Links
 
-- [Página inicial](https://tsc-berea.com.br/)
-- [Política de privacidade](https://tsc-berea.com.br/privacidade/)
+- [Página inicial](https://scrutia.com.br/)
+- [Política de privacidade](https://scrutia.com.br/privacidade/)
 - Contato: andervoc@gmail.com

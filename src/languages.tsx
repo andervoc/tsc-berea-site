@@ -2,7 +2,7 @@ import { en } from "./i18n/en";
 import { es } from "./i18n/es";
 import { pt, type Dictionary } from "./i18n/pt";
 
-export const site = "https://tsc-berea.com.br";
+export const site = "https://scrutia.com.br";
 export const languages: Dictionary[] = [pt, en, es];
 
 type PageName = keyof Dictionary["paths"];

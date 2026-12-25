@@ -1,41 +1,28 @@
-/* Berea — tokens da marca "Marcador". Fonte: brand/brand-guidelines.md. Espelho: tokens.json. */
+/* Scrutia, marca Cotejo. Gerado por build.py. */
 :root {
-  /* Marca */
-  --berea-musgo: #2e4a3c;
-  --berea-musgo-escuro: #1f3328;
-  --berea-areia: #eae1cc;
-  --berea-papel: #f6f0e1;
-  --berea-cobre: #b8651f; /* só gráfico (3,75:1 sobre papel); texto usa cobre-texto */
-  --berea-cobre-texto: #8a4a14; /* 6,0:1 sobre papel */
-  --berea-cobre-claro: #d98a43; /* fita do ícone e acento no escuro */
-  --berea-pedra: #3b3a36;
-  --berea-fundo-escuro: #17201b;
-  --berea-superficie-escura: #202b25;
-
-  /* Tipografia (arquivos embutidos nos apps: offline) */
-  --berea-font-serif: "Source Serif 4", Georgia, serif;
-  --berea-font-ui: "Manrope", system-ui, sans-serif;
-
-  /* Semânticos — claro */
-  --bg: var(--berea-papel);
-  --surface: #fffdf8;
-  --text: var(--berea-pedra);
-  --heading: var(--berea-musgo);
-  --accent: var(--berea-cobre-texto);
-  --accent-graphic: var(--berea-cobre);
-  --action-bg: var(--berea-musgo);
-  --action-text: var(--berea-areia);
+  --bg: #FFFFFF;
+  --surface: #EDECEA;
+  --text: #141414;
+  --text-muted: #5C5B58;
+  --heading: #141414;
+  --accent: #A82F1B;
+  --accent-graphic: #C73A22;
+  --action-bg: #141414;
+  --action-text: #FFFFFF;
+  --font-serif: "IBM Plex Serif", Georgia, serif;
+  --font-ui: "IBM Plex Sans", system-ui, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: var(--berea-fundo-escuro);
-    --surface: var(--berea-superficie-escura);
-    --text: var(--berea-areia);
-    --heading: var(--berea-areia);
-    --accent: var(--berea-cobre-claro);
-    --accent-graphic: var(--berea-cobre-claro);
-    --action-bg: var(--berea-areia);
-    --action-text: var(--berea-musgo-escuro);
-  }
+:root {
+  --bg: #141414;
+  --surface: #232322;
+  --text: #EDECEA;
+  --text-muted: #B4B2AD;
+  --heading: #FFFFFF;
+  --accent: #FF7A63;
+  --accent-graphic: #C73A22;
+  --action-bg: #EDECEA;
+  --action-text: #141414;
+}
 }

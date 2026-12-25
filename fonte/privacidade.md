@@ -1,13 +1,13 @@
 ---
-title: Política de privacidade do Berea
+title: Política de privacidade do Scrutia
 permalink: /privacidade/
 ---
 
-# Política de privacidade do Berea
+# Política de privacidade do Scrutia
 
-Última atualização: 16 de dezembro de 2026.
+Última atualização: 25 de dezembro de 2026.
 
-O Berea é um aplicativo de estudo bíblico que funciona no seu aparelho, sem conta e sem servidor próprio. **Não coletamos, não vendemos e não compartilhamos dados pessoais**, e o app não tem anúncios nem ferramentas de análise ou rastreamento.
+O Scrutia é um aplicativo de estudo bíblico que funciona no seu aparelho, sem conta e sem servidor próprio. **Não coletamos, não vendemos e não compartilhamos dados pessoais**, e o app não tem anúncios nem ferramentas de análise ou rastreamento.
 
 ## O que fica no seu aparelho
 
@@ -22,7 +22,7 @@ Fora isso, o app não se conecta a nada. Sem internet, a leitura, os estudos e a
 
 ## Este site
 
-O site tsc-berea.com.br é hospedado no GitHub Pages, que registra o endereço de IP de quem o acessa, como qualquer site. Nós não usamos cookies, análise de acesso, anúncios nem formulários. Se você tocar em "Quero testar", você sai do site e a conversa acontece pelo WhatsApp ou pelo e-mail, que seguem as próprias políticas; só guardamos o que você mesmo nos escrever, para combinar o teste.
+O site scrutia.com.br é hospedado no GitHub Pages, que registra o endereço de IP de quem o acessa, como qualquer site. Nós não usamos cookies, análise de acesso, anúncios nem formulários. Se você tocar em "Quero testar", você sai do site e a conversa acontece pelo WhatsApp ou pelo e-mail, que seguem as próprias políticas; só guardamos o que você mesmo nos escrever, para combinar o teste.
 
 ## Arquivos que você exporta ou importa
 
@@ -36,7 +36,7 @@ Se você ativou a cópia de segurança do Android, o sistema guarda na sua conta
 
 ## Crianças
 
-O Berea não é dirigido a crianças e não coleta dados de ninguém.
+O Scrutia não é dirigido a crianças e não coleta dados de ninguém.
 
 ## Seus direitos
 

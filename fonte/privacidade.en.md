@@ -1,10 +1,10 @@
-# Berea privacy policy
+# Scrutia privacy policy
 
-Last updated: December 16, 2026.
+Last updated: December 25, 2026.
 
 This is a translation. If it differs from the [Portuguese version](/privacidade/), the Portuguese version prevails.
 
-Berea is a Bible study app that works on your device, with no account and no server of its own. **We do not collect, sell or share personal data**, and the app has no ads and no analytics or tracking tools.
+Scrutia is a Bible study app that works on your device, with no account and no server of its own. **We do not collect, sell or share personal data**, and the app has no ads and no analytics or tracking tools.
 
 ## What stays on your device
 
@@ -19,7 +19,7 @@ Apart from that, the app connects to nothing. Without internet, reading, studies
 
 ## This website
 
-The tsc-berea.com.br website is hosted on GitHub Pages, which logs the IP address of visitors, like any website. We use no cookies, analytics, ads or forms. If you tap "I want to test", you leave the site and the conversation happens on WhatsApp or by email, which follow their own policies; we only keep what you yourself write to us, to arrange the test.
+The scrutia.com.br website is hosted on GitHub Pages, which logs the IP address of visitors, like any website. We use no cookies, analytics, ads or forms. If you tap "I want to test", you leave the site and the conversation happens on WhatsApp or by email, which follow their own policies; we only keep what you yourself write to us, to arrange the test.
 
 ## Files you export or import
 
@@ -33,7 +33,7 @@ If you have turned on Android backup, the system stores the app's database in yo
 
 ## Children
 
-Berea is not directed at children and collects no data from anyone.
+Scrutia is not directed at children and collects no data from anyone.
 
 ## Your rights
 

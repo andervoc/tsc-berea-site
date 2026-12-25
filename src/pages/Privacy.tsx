@@ -21,8 +21,8 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
           <div className="wrap">
             <a href={t.paths.home}>
               <picture>
-                <source srcSet="/logo/berea-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
-                <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" />
+                <source srcSet="/logo/scrutia-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
+                <img src="/logo/scrutia-lockup-light.svg" alt="Scrutia" width="136" height="36" />
               </picture>
             </a>
           </div>

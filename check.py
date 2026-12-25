@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SITE = "https://tsc-berea.com.br"
+SITE = "https://scrutia.com.br"
 # idioma -> (início, política)
 LANGS = {"pt-BR": ("/", "/privacidade/"), "en": ("/en/", "/en/privacy/"), "es": ("/es/", "/es/privacidad/")}
 PAGES = {f"{path[1:]}index.html": lang for lang, paths in LANGS.items() for path in paths} | {"404.html": "pt-BR"}
@@ -131,8 +131,8 @@ def check_drift():
         if not sitemap.exists() or f"<loc>{url}</loc>" not in sitemap.read_text():
             errors.append(f"sitemap.xml sem {url}")
     cname = ROOT / "CNAME"
-    if not cname.exists() or cname.read_text().strip() != "tsc-berea.com.br":
-        errors.append("CNAME deve conter tsc-berea.com.br")
+    if not cname.exists() or cname.read_text().strip() != "scrutia.com.br":
+        errors.append("CNAME deve conter scrutia.com.br")
     for path, _ in LANGS.values():
         name = f"{path[1:]}index.html"
         if not (ROOT / name).exists():
