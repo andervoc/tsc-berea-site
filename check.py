@@ -114,12 +114,12 @@ def check_drift():
     if brand.exists() and (not tokens.exists() or tokens.read_text() != brand.read_text()):
         errors.append("tokens.css difere de ../brand/tokens.css")
     sitemap = ROOT / "sitemap.xml"
-    for url in ("https://tsc-berea.com.br/", "https://tsc-berea.com.br/privacidade/"):
+    for url in ("https://scrutia.com.br/", "https://scrutia.com.br/privacidade/"):
         if not sitemap.exists() or url not in sitemap.read_text():
             errors.append(f"sitemap.xml sem {url}")
     cname = ROOT / "CNAME"
-    if not cname.exists() or cname.read_text().strip() != "tsc-berea.com.br":
-        errors.append("CNAME deve conter tsc-berea.com.br")
+    if not cname.exists() or cname.read_text().strip() != "scrutia.com.br":
+        errors.append("CNAME deve conter scrutia.com.br")
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     if 'id="testar"' not in home:
         errors.append('index.html: falta a seção id="testar"')

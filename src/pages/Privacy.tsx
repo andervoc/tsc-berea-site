@@ -9,7 +9,7 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{p.title}</title>
         <meta name="description" content={p.description} />
-        <link rel="canonical" href="https://tsc-berea.com.br/privacidade/" />
+        <link rel="canonical" href="https://scrutia.com.br/privacidade/" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="/tokens.css" />
         <link rel="stylesheet" href="/styles.css" />
@@ -19,8 +19,8 @@ export function Privacy({ t, body }: { t: Dictionary; body: string }) {
           <div className="wrap">
             <a href="/">
               <picture>
-                <source srcSet="/logo/berea-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
-                <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" />
+                <source srcSet="/logo/scrutia-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
+                <img src="/logo/scrutia-lockup-light.svg" alt="Scrutia" width="136" height="36" />
               </picture>
             </a>
           </div>

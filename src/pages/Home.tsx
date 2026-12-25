@@ -8,15 +8,15 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
     ["captura-4-estudo", h.shotEditor],
     ["captura-5-pulpito", h.shotPulpit],
   ];
-  const url = "https://tsc-berea.com.br/";
+  const url = "https://scrutia.com.br/";
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": `${url}#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url, logo: `${url}logo/berea-symbol.svg`, email },
-      { "@type": "WebSite", name: "Berea", url, inLanguage: t.lang },
+      { "@type": "Organization", "@id": `${url}#empresa`, name: "Tudo Sob Controle Tecnologia Ltda", url, logo: `${url}logo/scrutia-symbol.svg`, email },
+      { "@type": "WebSite", name: "Scrutia", url, inLanguage: t.lang },
       {
         "@type": "MobileApplication",
-        name: "Berea",
+        name: "Scrutia",
         description: h.description,
         url,
         operatingSystem: "Android",
@@ -36,20 +36,20 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{h.title}</title>
         <meta name="description" content={h.description} />
-        <link rel="canonical" href="https://tsc-berea.com.br/" />
+        <link rel="canonical" href="https://scrutia.com.br/" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <meta property="og:title" content={h.ogTitle} />
         <meta property="og:description" content={h.ogDescription} />
-        <meta property="og:image" content="https://tsc-berea.com.br/og.png" />
+        <meta property="og:image" content="https://scrutia.com.br/og.png" />
         <meta property="og:type" content="website" />
         <link rel="stylesheet" href="/tokens.css" />
         <link rel="stylesheet" href="/styles.css" />
         <meta property="og:url" content={url} />
-        <meta property="og:site_name" content="Berea" />
+        <meta property="og:site_name" content="Scrutia" />
         <meta property="og:locale" content="pt_BR" />
         <meta property="og:image:width" content="1024" />
         <meta property="og:image:height" content="500" />
-        <meta property="og:image:alt" content="Berea: onde você parou, você continua" />
+        <meta property="og:image:alt" content="Scrutia: leia, compare, confira" />
         <meta name="twitter:card" content="summary_large_image" />
         {/* dado estruturado, não JavaScript; "<" escapado para não fechar a tag */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
@@ -58,8 +58,8 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         <header className="site-header">
           <div className="wrap">
             <picture>
-              <source srcSet="/logo/berea-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
-              <img src="/logo/berea-lockup-light.svg" alt="Berea" width="120" height="36" />
+              <source srcSet="/logo/scrutia-lockup-dark.svg" media="(prefers-color-scheme: dark)" />
+              <img src="/logo/scrutia-lockup-light.svg" alt="Scrutia" width="136" height="36" />
             </picture>
             <a className="btn" href="#testar">{h.wantTest}</a>
           </div>
