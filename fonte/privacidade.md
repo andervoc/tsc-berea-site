@@ -15,7 +15,7 @@ Tudo o que você cria fica só no aparelho: estudos e as imagens neles, pedidos 
 
 ## Quando o app usa a rede
 
-1. **Baixar versões da Bíblia.** Ao abrir a tela de versões, o app consulta uma lista e baixa os arquivos escolhidos do repositório público `andervoc/berea-biblias`, hospedado no GitHub. O GitHub vê o endereço de IP do aparelho, como em qualquer download. O app não envia nenhum dado seu nessas consultas.
+1. **Baixar versões da Bíblia.** Ao abrir a tela de versões, o app consulta uma lista e baixa os arquivos escolhidos do repositório público `andervoc/scrutia-biblias`, hospedado no GitHub. O GitHub vê o endereço de IP do aparelho, como em qualquer download. O app não envia nenhum dado seu nessas consultas.
 2. **Projetar o púlpito numa TV ou projetor.** Se você usar essa função, o app procura aparelhos na sua rede local (Wi-Fi) e envia a eles as imagens dos slides, direto do aparelho, sem passar pela internet.
 
 Fora isso, o app não se conecta a nada. Sem internet, a leitura, os estudos e as demais funções continuam funcionando.

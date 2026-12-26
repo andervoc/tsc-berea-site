@@ -12,7 +12,7 @@ Everything you create stays only on your device: studies and the images in them,
 
 ## When the app uses the network
 
-1. **Downloading Bible versions.** When you open the versions screen, the app fetches a list and downloads the files you choose from the public repository `andervoc/berea-biblias`, hosted on GitHub. GitHub sees the device's IP address, as with any download. The app sends none of your data in these requests.
+1. **Downloading Bible versions.** When you open the versions screen, the app fetches a list and downloads the files you choose from the public repository `andervoc/scrutia-biblias`, hosted on GitHub. GitHub sees the device's IP address, as with any download. The app sends none of your data in these requests.
 2. **Showing the pulpit slides on a TV or projector.** If you use this feature, the app looks for devices on your local network (Wi-Fi) and sends them the slide images, directly from your device, without going through the internet.
 
 Apart from that, the app connects to nothing. Without internet, reading, studies and the other features keep working.
