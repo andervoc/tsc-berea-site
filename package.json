@@ -1,5 +1,5 @@
 {
-  "name": "tsc-berea-site",
+  "name": "scrutia-site",
   "version": "1.0.0",
   "scripts": {
     "build": "tsx tool/build.tsx",
@@ -7,13 +7,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andervoc/tsc-berea-site.git"
+    "url": "git+https://github.com/andervoc/scrutia-site.git"
   },
   "type": "module",
   "bugs": {
-    "url": "https://github.com/andervoc/tsc-berea-site/issues"
+    "url": "https://github.com/andervoc/scrutia-site/issues"
   },
-  "homepage": "https://github.com/andervoc/tsc-berea-site#readme",
+  "homepage": "https://github.com/andervoc/scrutia-site#readme",
   "private": true,
   "dependencies": {
     "react": "^19.3.1",
